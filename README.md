@@ -1,13 +1,13 @@
-I’m a fullstack engineer who has spent the last 8 years building web products in TypeScript and Python, mostly for e-commerce and advertising companies.
+I'm a senior fullstack engineer with 8+ years building web products in TypeScript and Python, for e-commerce, advertising, and SaaS companies.
 
-Most of my work has been on React/Next.js frontends with Django or Node.js backends, as part of product teams. At Deviget, I worked on an advertising platform where our team rebuilt the database layer to handle a growing volume of events; I contributed to schema modeling and query optimization, built REST API endpoints, and implemented features for clients like MyCode and WithBroadcast. Before that, I worked on Petco’s web apps at Oowlish.
+Most of my work has been on React/Next.js frontends with Django backends, as part of remote product teams serving US clients. At Deviget, I owned the UI/UX and front-end of MyCode's application, rebuilt from scratch: I designed the product in Figma and built every screen in React/Next.js. I also delivered WithBroadcast's onboarding flow, built REST APIs in Django/DRF, and helped rebuild the data layer of a multi-service ad platform through schema modeling and query optimization. Before that, I worked on Petco's web apps at Oowlish.
 
-I started my career in graphic design, and it still shapes how I work: I like sketching ideas in Figma with designers and product people before writing code.
+I started my career in graphic design, and it still shapes how I work: I like sketching ideas in Figma with designers and product people before writing code, so requirements are clear before the first commit.
 
-These days I’m freelancing on a mobile app for a nutrition practice, where AI helps turn assessment results into reports patients can understand.
+These days I'm building a programming education platform: 20 in-depth courses (Python, Django, React, TypeScript, SQL, system design, AI), a Python pipeline that runs every code example and checks quality automatically, and now a full-stack app with authentication and an AI tutor that answers questions from course content.
 
-I enjoy teams where people share what they know, and I’m always glad to learn from others. I’m based in Eusébio, Brazil, speak English fluently, and I’m open to mid-level or senior fullstack roles on remote teams.
+I enjoy teams where people share what they know, and I'm always glad to learn from others. I'm based in Eusébio, Brazil, speak English fluently, and I'm open to senior fullstack roles on remote teams.
 
-Stack: TypeScript • JavaScript • Python • React • Next.js • React Native • Node.js • Django/DRF • PostgreSQL • MySQL • Docker
+**Stack:** TypeScript • JavaScript • Python • React • Next.js • Django/DRF • PostgreSQL • MySQL • GraphQL • Tailwind CSS • Docker • GitHub Actions • Claude Code
 
 [Email](mailto:arthurdaquinosilva@gmail.com) · [LinkedIn](https://www.linkedin.com/in/arthur-antunes-de-aquino-silva)
